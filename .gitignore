@@ -1,2 +1,4 @@
 output/dump
 .DS_Store
+# Kept local; the 132.8 MB file exceeds GitHub's 100 MB limit (committed compressed as .gz)
+output/case/v2.0/leftCase-v2 v1.step
